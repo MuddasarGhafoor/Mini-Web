@@ -43,7 +43,6 @@ A gallery of 60 small websites and UI components, built one at a time with plain
 - [Project structure](#project-structure)
 - [Getting started](#getting-started)
 - [Adding a MiniWeb](#adding-a-miniweb)
-- [How CodePlay uses this repo](#how-codeplay-uses-this-repo)
 - [Deployment](#deployment)
 - [Roadmap](#roadmap)
 - [License](#license)
@@ -52,14 +51,15 @@ A gallery of 60 small websites and UI components, built one at a time with plain
 
 **MiniWeb** collects the small projects built while learning web development: cards, navigation bars, clocks, calculators, games and CSS experiments. Each one is a single page or a single section, written in plain HTML, CSS and JavaScript, with no frameworks and no build tools.
 
-The page at the root of this repo is a gallery for all of them. It reads the project list from [`miniweb.json`](miniweb.json), so adding a project never means touching the gallery's code. The same file feeds the MiniWeb page on [CodePlay](https://codeplay-steel.vercel.app/miniweb), so both sites always show the same projects.
+The page at the root of this repo is a gallery for all of them. It reads the project list from [`miniweb.json`](miniweb.json), so adding a project never means touching the gallery's code.
 
 ## Features
 
 - **Search across everything**: title, description, category, number and tech. Several words narrow the results, and pressing <kbd>/</kbd> jumps to the search box.
 - **Custom category dropdown** with a count for each category and full keyboard support: arrow keys, <kbd>Home</kbd> and <kbd>End</kbd>, <kbd>Enter</kbd>, <kbd>Esc</kbd>, and typing a letter to jump to a category.
 - **Shareable views**: the search and category live in the address bar (`?q=clock&category=Time`), so a link opens the same results, and coming back from a project keeps them.
-- **Every project on its own page**, at its own address, with its own design untouched.
+- **Every project on its own page**, at its own address, with its own design untouched. A small round button in the bottom-left corner leads back to the gallery, with the search and category kept.
+- **Tidy, even cards**: every card is the same height, shows its full description, and has its tech and "Open project" link on a separate row.
 - **Light and dark themes** for the gallery: it follows the system setting until a visitor picks one, then remembers the choice. Projects keep their own look.
 - **Responsive** from small phones to wide screens, with lazy-loaded thumbnails, a themed scrollbar and reduced-motion support.
 - **No build step and no dependencies**: the files are served exactly as they are.
@@ -152,7 +152,7 @@ The page at the root of this repo is a gallery for all of them. It reads the pro
 | --- | --- |
 | Pages | HTML5, CSS3 (custom properties, grid, flexbox, animations) |
 | Gallery | Vanilla JavaScript: `fetch`, `URLSearchParams`, the History API and `localStorage` |
-| Data | [`miniweb.json`](miniweb.json), shared with CodePlay |
+| Data | [`miniweb.json`](miniweb.json) |
 | Hosting | [GitHub Pages](https://pages.github.com/) |
 
 ## Project structure
@@ -163,6 +163,7 @@ Mini-Web/
 ├── assets/
 │   ├── style.css        # Gallery styles, light and dark themes
 │   ├── script.js        # Loads miniweb.json, search, category dropdown, theme toggle
+│   ├── back.js          # The back-to-gallery button shown on every project
 │   └── logo.svg         # Logo and favicon
 ├── miniweb.json         # Every project's title, description, category and tech
 ├── thumbnails/          # One card image per project, named after its folder
@@ -204,6 +205,12 @@ A single project doesn't need a server: open the `index.html` inside its folder.
 
 1. **Create the folder**, numbered after the last one, for example `61_Weather_Card/`, with an `index.html` inside.
    Link files relative to the folder (`style.css`, `images/sun.png`), never from the root (`/style.css`).
+   Add the back button as the last line before `</body>`:
+
+   ```html
+   <script src="../assets/back.js" defer></script>
+   ```
+
 2. **Add a thumbnail**: `thumbnails/61_Weather_Card.png`. Keep it wide like the others; cards crop it to 16:9 from the top.
 3. **Add its entry** at the end of the `miniwebs` list in `miniweb.json`:
 
@@ -213,7 +220,7 @@ A single project doesn't need a server: open the `index.html` inside its folder.
      "folder": "61_Weather_Card",
      "title": "Weather Card",
      "category": "Components",
-     "description": "One or two sentences on what it is and what it does.",
+     "description": "A weather card showing today's temperature and conditions.",
      "tech": ["html5", "css3", "javascript"]
    }
    ```
@@ -227,25 +234,18 @@ To change an existing project, edit its files or its entry in `miniweb.json` and
 
 | Field | What it is |
 | --- | --- |
-| `intro` | The line of text at the top of CodePlay's MiniWeb page. |
 | `id` | The card number, shown as `61`. Keep it unique and in order. |
 | `folder` | The project's folder name, exactly as written, including upper and lower case. |
 | `title` | The card heading. |
 | `category` | The group it's listed under in the dropdown. A new name adds a new category. |
-| `description` | The card text. Cards show the first three lines. |
-| `tech` | What it's built with, as [Devicon](https://devicon.dev) names: `html5`, `css3`, `javascript` and so on. The gallery shows them as text, CodePlay as icons. |
+| `description` | The card text, shown in full. Keep it to one short sentence of about 60 to 90 characters, so every card stays the same height. |
+| `tech` | What it's built with, in lower case: `html5`, `css3`, `javascript` and so on. Cards show them as `HTML · CSS · JS`. |
 | `thumbnail` | *Optional.* Only needed when the image isn't `thumbnails/<folder>.png`, for example `"61_Weather_Card.jpg"`. |
 
 ### Good to know
 
 - **Letter case matters online.** `Image.png` and `image.png` are different files on GitHub Pages, even though Windows treats them as the same.
 - **JSON is strict.** Every entry except the last needs a comma after its closing `}`, and text goes in double quotes. If the file can't be read, the gallery shows an error, so check locally before pushing.
-
-## How CodePlay uses this repo
-
-[CodePlay](https://codeplay-steel.vercel.app/) is the main showcase for these and other projects. Its MiniWeb page reads `miniweb.json` from this repo's GitHub Pages site and shows every project from here, so **a push to this repo updates both sites**: the gallery straight away, and CodePlay within about 10 minutes. Nothing needs changing in the CodePlay repo.
-
-The difference is how projects open: CodePlay shows them inside its own viewer, while this gallery opens each one on its own page.
 
 ## Deployment
 
@@ -257,7 +257,7 @@ The site runs on GitHub Pages, straight from the `main` branch, with nothing to 
 
 The `.nojekyll` file makes Pages serve every file exactly as it is, without Jekyll processing.
 
-To host it on [Vercel](https://vercel.com/new) instead, import the repository, set **Framework Preset** to **Other**, leave the build command and output directory empty, and deploy. CodePlay would then need to point at the new address.
+To host it on [Vercel](https://vercel.com/new) instead, import the repository, set **Framework Preset** to **Other**, leave the build command and output directory empty, and deploy.
 
 ## Roadmap
 

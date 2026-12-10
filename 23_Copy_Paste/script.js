@@ -3,7 +3,7 @@ document.addEventListener("copy", (event) => {
 
     event.clipboardData.setData(
         "text/plain",
-        "kr dia na copy paste, bola bhi tha mtt krna"
+        "Copied it anyway? This page did ask you not to. Haha..."
     );
 
     event.preventDefault();
