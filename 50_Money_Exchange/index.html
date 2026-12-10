@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exchange Rate Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Currency Converter</h1>
+        <p>Select currencies & enter amount</p>
+
+        <div class="currency-box">
+            <select id="currency-one"></select>
+            <input type="number" id="amount-one" value="1">
+        </div>
+
+        <div class="swap-container">
+            <button id="swap">⇅</button>
+            <div id="rate"></div>
+        </div>
+
+        <div class="currency-box">
+            <select id="currency-two"></select>
+            <input type="number" id="amount-two">
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a{ text-decoration: none; }
+
+body{
+    background-color: darkgrey;
+    min-height: 100vh;
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    background-color: rgb(80, 79, 79);
+    max-width: 350px;
+    padding: 24px;
+    border-radius: 15px;
+    box-shadow: 0 20px 25px 15px rgba(0, 0, 0, 0.5)
+                0 40px 30px 15px rgba(0, 0, 0, 0.1);
+}
+
+.image{
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.image::after{
+    background: rgb(226, 251, 243);
+    content: url(images/eye.png);
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: all 0.25s ease;
+}
+
+.image:hover::after{ opacity: 0.7; }
+
+.image img{
+    width: 100%;
+    display: block;
+}
+
+.body{
+    padding: 15px;
+    border-bottom: 1px solid darkgray;
+    margin-bottom: 10px;
+}
+
+.title{
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.title:hover{ color: aqua; }
+
+.text{
+    color: rgb(126, 126, 243);
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    margin-top: -10px;
+}
+
+.wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 500;
+}
+
+.price{ color: aqua; }
+.countdown{ color: rgb(126, 126, 243); }
+.icon{ margin-right: 6px; }
+
+.footer{
+    display: flex;
+    align-items: center;
+    margin: 5px;
+}
+
+.author-img{
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.author-name{
+    color: rgb(126, 126, 243);
+    font-weight: 500;
+}
+
+.author-name a{
+    color: white;
+    font-weight: 400;
+}
+
+.author-name a:hover{ color: aqua; }

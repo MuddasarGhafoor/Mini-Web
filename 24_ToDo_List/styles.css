@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, Courier, monospace;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #153677, #4e085f);
+    padding: 10px;
+}
+
+.todo-app {
+    width: 100%;
+    max-width: 540px;
+    background: #fff;
+    margin: 100px auto 20px;
+    padding: 40px 30px 70px;
+    border-radius: 10px;
+}
+
+ul {
+    list-style: none;
+    max-height: 300px; /* Set a height limit for the list */
+    overflow-y: auto; /* Enable vertical scrolling */
+    padding: 0;
+    margin: 0;
+}
+
+/* Scrollbar styling for WebKit browsers */
+ul::-webkit-scrollbar {
+    width: 8px; /* Scrollbar width */
+}
+
+ul::-webkit-scrollbar-thumb {
+    background: #4e085f; /* Scrollbar thumb color */
+    border-radius: 10px; /* Increased border radius for rounded corners */
+}
+
+ul::-webkit-scrollbar-thumb:hover {
+    background: #153677; /* Thumb color on hover */
+}
+
+ul::-webkit-scrollbar-track {
+    background: transparent; /* Removes track background */
+    border-radius: 10px; /* Match the thumb's rounded style */
+}
+
+ul::-webkit-scrollbar-button {
+    display: none; /* Removes the arrows */
+}
+
+/* Scrollbar styling for Firefox */
+ul {
+    scrollbar-color: #4e085f transparent; /* Thumb color and transparent track */
+    scrollbar-width: thin; /* Set scrollbar width */
+}
+
+
+
+.todo-app h2 {
+    color: #002765;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    font-weight: 900;
+}
+
+.todo-app h2 img {
+    width: 25px;
+    margin-left: 10px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #edeef0;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px;
+    font-weight: 14px;
+}
+
+button {
+    border: none;
+    outline: none;
+    padding: 16px 50px;
+    background: #00b42c;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 40px;
+}
+
+ul li {
+    list-style: none;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 12px 8px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+}
+
+ul li::before {
+    content: "";
+    position: absolute;
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    background-image: url(images/unchecked.png);
+    background-size: cover;
+    background-position: center;
+    top: 10px;
+    left: 8px;
+}
+
+ul li.checked {
+    color: #555;
+    text-decoration: line-through;
+}
+
+ul li.checked::before {
+    background-image: url(images/checked.png);
+}
+
+ul li span {
+    position: absolute;
+    right: 0;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    color: #555;
+    list-style: 40px;
+    text-align: center;
+    border-radius: 50px;
+}
+
+ul li span:hover {
+    background: #edeef0;
+}

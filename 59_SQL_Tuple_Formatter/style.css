@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: #f4f7fb;
+    color: #1f2937;
+    width: 100vw;
+    height: 100vh;
+    padding: 15px 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 1.8rem;
+    height: 40px;
+}
+
+textarea,
+pre {
+    position: absolute;
+    top: 70px;
+    width: calc(50% - 30px);
+    height: calc(100vh - 160px);
+    padding: 15px;
+    border-radius: 10px;
+    font-family: "Fira Code", monospace;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+textarea {
+    left: 20px;
+    background: #222;
+    color: #fff;
+    border: 1px solid #d1d5db;
+    resize: none;
+    outline: none;
+}
+
+
+pre {
+    right: 20px;
+    background: #111827;
+    color: #f8fafc;
+    border: 1px solid #1f2937;
+    overflow: auto;
+    white-space: pre;
+}
+
+.buttons {
+    position: absolute;
+    bottom: 20px;
+}
+
+.buttons:first-of-type {
+    left: calc(25% - 70px);
+}
+
+.buttons:last-of-type {
+    right: calc(25% - 90px);
+}
+
+button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #8a2be2;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .2s;
+}
+
+button:hover {
+    background: #7805e3;
+    transform: translateY(-2px);
+}
+
+#copyMsg {
+    position: absolute;
+    bottom: 65px;
+    right: calc(25% - 60px);
+    display: none;
+    background: #dcfce7;
+    color: #166534;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+textarea::-webkit-scrollbar,
+pre::-webkit-scrollbar {
+    width: 8px;
+}
+
+textarea::-webkit-scrollbar-thumb,
+pre::-webkit-scrollbar-thumb {
+    background: #9ca3af;
+    border-radius: 20px;
+}
+
+@media(max-width:900px) {
+    body {
+        overflow: auto;
+    }
+
+    textarea,
+    pre {
+        position: static;
+        width: 100%;
+        height: 35vh;
+        display: block;
+        margin-bottom: 10px;
+    }
+
+    .buttons {
+        position: static;
+        display: flex;
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+}

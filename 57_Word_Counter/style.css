@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap");
+
+body {
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to right, #8e44ad, #3498db);
+  color: #fff;
+}
+
+.container {
+  width: 450px;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 15px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.text-input {
+  width: 90%;
+  height: 150px;
+  margin: 15px auto;
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  outline: none;
+  transition: all 0.3s ease;
+  resize: none;
+  overflow: auto;
+  scrollbar-width: none;
+}
+
+::placeholder {
+  color: #000000;
+  opacity: 0.5;
+}
+
+.text-input::-webkit-scrollbar {
+  display: none;
+}
+
+.text-input:focus {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.stats {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 16px;
+}
+
+section {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 8px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}

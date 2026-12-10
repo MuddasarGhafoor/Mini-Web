@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Random Password Generator</h1>
+        <div class="display">
+            <input type="text" id="password" placeholder="Password">
+            <ion-icon onclick="copyPassword()" name="copy-outline"></ion-icon>
+        </div>
+        <button onclick="createPassword()"><ion-icon name="flash-outline"></ion-icon>Generate Password</button>
+    </div>
+
+    <script src="script.js"></script>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 80%;
+  height: 90%;
+}
+
+#display-joke {
+  font-size: 2rem;
+  font-family: "Playfair Display", serif;
+}
+
+.btn {
+  padding: 10px;
+  margin: 40px;
+  font-size: large;
+  border: none;
+  background: transparent;
+  border-bottom: 2px solid crimson;
+  color: crimson;
+  cursor: pointer;
+}

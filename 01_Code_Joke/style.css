@@ -1,0 +1,51 @@
+:root {
+    --color1: #333;
+    --color2: #f5f5f5;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    color: var(--color2);
+    background-color: var(--color1);
+}
+
+.logo img {
+    margin-left: 5vh;
+    height: 8vh;
+}
+
+.name {
+    margin-left: 5vh;
+    font-size: xx-large;
+    font-weight: bold;
+}
+
+main {
+    background-color: var(--color2);
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#joke {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 70%;
+    width: 70%;
+    background-color: var(--color1);
+    color: var(--color2);
+    font-weight: bold;
+    font-size: xx-large;
+    border-radius: 50px;
+    padding: 0vh 3vw;
+}

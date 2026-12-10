@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #F0F8FF;
+    /* background: #FBF5DF;
+    background: #FFF1E6;
+    background: #FFF9E3; */
+}
+
+ion-icon{
+    font-size: 50px;
+}
+
+.wrapper{
+    display: inline-flex;
+    list-style: none;
+}
+
+.wrapper .icon{
+    position: relative;
+    background: #ffffff;
+    border-radius: 50px;
+    padding: 15px;
+    margin: 10px;
+    width: 50px;
+    height: 50px;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: all 0.5s
+        cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .tooltrip{
+    position: absolute;
+    top: 0;
+    font-size: 14px;
+    background: #ffffff;
+    color: #ffffff;
+    padding: 5px 8px;
+    border-radius: 5px;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.5s
+        cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .tooltrip::before{
+    position: absolute;
+    content: "";
+    height: 8px;
+    width: 8px;
+    background: #ffffff;
+    bottom: -3px;
+    left: 50%;
+    transform: translate(-50%) rotate(45deg);
+    transition: all 0.5s
+        cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .icon:hover .tooltrip{
+    top: -45px;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.wrapper .icon:hover span,
+.wrapper .icon:hover .tooltrip{
+    text-shadow: 0px -1px 0px rgba(0, 0, 0, 0.1);
+}
+
+.facebook{
+    --color: #1877f2;
+}
+
+.twitter{
+    --color: #1da1f2;
+}
+
+.instagram{
+    --color: #e440f5;
+}
+
+.github{
+    --color: #333333;
+}
+
+.youtube{
+    --color: #cd201f;
+}
+
+.icon:hover,
+.icon:hover .tooltrip,
+.icon:hover .tooltrip::before{
+    background: var(--color);
+    color: white;
+}

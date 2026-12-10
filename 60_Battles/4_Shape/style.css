@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #62306D;
+}
+
+div{
+    position: absolute;
+    top: 70px;
+    width: 80px;
+    height: 160px;
+    background-color: #F7EC7D;
+}
+
+.div-1{
+    left: 120px;
+    border-radius: 80px 0 40px 0;
+}
+
+.div-2{
+    left: 198px;
+    border-radius: 0 80px 0 40px;
+}

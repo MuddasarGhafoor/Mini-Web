@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+img {
+    width: 50vw;
+}
+
+h1 {
+    color: white;
+}
+
+.name {
+    color: dodgerblue;
+}
+
+.work {
+    color: aqua;
+}
+
+.voice {
+    width: 50px;
+    display: none;
+}
+
+.btn {
+    width: 30%;
+    background: linear-gradient(to right, rgb(3, 94, 231), rgb(186, 17, 149));
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: large;
+    font-weight: bold;
+    box-shadow: 2px 2px 10px rgb(3, 94, 231);
+    transition: all 0.5s;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.btn:hover {
+    box-shadow: 2px 2px 20px rgb(3, 94, 231);
+    letter-spacing: 2px;
+}
+
+ion-icon {
+    width: 25px;
+    height: 25px;
+}

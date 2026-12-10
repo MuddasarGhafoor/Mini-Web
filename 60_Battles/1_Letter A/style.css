@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #62306D;
+}
+
+.shape{
+    position: absolute;
+    top: 80px;
+    left: 149px;
+    height: 140px;
+    width: 42px;
+    background-color: #FEF9CA;
+    transform: skew(-20deg);
+}
+
+.shape-1{
+    left: 209px;
+    background-color: #C5B732;
+    transform: rotateY(180deg) skew(-20deg);
+}
+
+.shape::before{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 17px;
+    width: 52px;
+    height: 50px;
+    transform: skew(-25deg);
+    background-color: #E38F66;
+}
+
+.shape-1::before{
+    background-color: #AA445F;
+}

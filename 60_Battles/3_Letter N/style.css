@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #998235;
+}
+
+div{
+    position: absolute;
+    top: 70px;
+    left: 135px;
+    width: 40px;
+}
+
+.div-1,
+.div-3{
+    background-color: #0B2429;
+    height: 230px;
+}
+
+.div-3{
+    top: 0;
+    left: 225px;
+    z-index: -2;
+}
+
+.div-2{
+    top: 65px;
+    left: 180px;
+    height: 170px;
+    background-color: #FCBE5C;
+    transform: rotate(-20deg) skewY(20deg);
+    z-index: -1;
+}

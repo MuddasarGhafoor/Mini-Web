@@ -1,0 +1,107 @@
+:root{
+    --primary: #57ff15;
+    --color: #f00;
+    --transparent: #f00b;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 70px;
+    font-weight: 700;
+    user-select: none;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #2f2f2f;
+}
+
+input{
+    display: none;
+}
+
+label{
+    position: relative;
+    display: block;
+    overflow: hidden;
+    cursor: pointer;
+    padding: 75px 200px;
+    border-radius: 10em;
+    background: linear-gradient(0deg, #333, #242424);
+    box-shadow: 0 1px 0 #404040, 0 -1px 0 #404040, inset 0 6px 3px #111, inset 0 14px 8px #191919;
+}
+
+label .off,
+label .on{
+    position: absolute;
+    inset: 40px 40px 22px 50px;
+    color: var(--primary);
+    text-shadow: 0 0 30px var(--primary);
+}
+
+label .off{
+    --primary: #f00;
+    text-align: right;
+}
+
+label .switch{
+    position: absolute;
+    inset: 15px 200px 15px 15px;
+    border-radius: 10em;
+    background: linear-gradient(0deg, #242424, #333);
+    box-shadow: 0 6px 3px #111, 0 14px 8px #191919;
+    transition: 1s ease;
+    z-index: 100;
+}
+
+label .switch::before{
+    position: absolute;
+    content: "";
+    inset: 55px 80px;
+    border-radius: 10em;
+    background-color: var(--color);
+    box-shadow: 0 0 20px var(--color);
+    transition: 1s ease;
+    animation: blink 0.1s linear infinite;
+}
+
+@keyframes blink {
+    0%{
+        background-color: var(--color);
+        box-shadow: 0 0 20px var(--color);
+    }
+    100%{
+        background-color: var(--transparent);
+        box-shadow: 0 0 20px var(--transparent);
+    }
+}
+
+input:checked ~ label .switch{
+    inset: 15px 15px 15px 200px;
+}
+
+input:checked ~ label .switch::before{
+    --color: #57ff15;
+    --transparent: #57ff15;
+}
+
+label .on,
+input:checked ~ label .off{
+    opacity: 0;
+    transition: all 0.5s ease 0s;
+}
+
+label .off,
+input:checked ~ label .on{
+    opacity: 1;
+    transition: all 1s ease 0.5s;
+}

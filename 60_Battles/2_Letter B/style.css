@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #6592CF;
+}
+
+.div{
+    margin: 100px;
+    width: 100px;
+    height: 80px;
+    background-color: #060F55;
+    border-radius: 0 80px 80px 0;
+    box-shadow: 0 60px 0 #060F55, 40px 0 0 #2E3B9F, 40px 60px 0 #2E3B9F, 80px 0 0 #515DBD, 80px 60px 0 #515DBD;
+}

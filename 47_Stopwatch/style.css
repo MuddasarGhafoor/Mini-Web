@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(45deg, #443238 , #a988a4);
+    backdrop-filter: blur(10px);
+    color: white;
+}
+
+.stopwatch {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.timerDisplay {
+    font-size: 50px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: all 0.2s ease-in-out;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    font-size: 18px;
+    border: none;
+    padding: 12px 24px;
+    margin: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0px 0px 8px rgba(255, 255, 255, 0.2);
+}
+
+.start {
+    background: rgba(0, 255, 0, 0.7);
+}
+
+.start:hover {
+    background: rgba(0, 255, 0, 1);
+    box-shadow: 0px 0px 12px rgba(0, 255, 0, 0.8);
+}
+
+.stop {
+    background: rgba(255, 0, 0, 0.7);
+}
+
+.stop:hover {
+    background: rgba(255, 0, 0, 1);
+    box-shadow: 0px 0px 12px rgba(255, 0, 0, 0.8);
+}
+
+.reset {
+    background: rgba(0, 102, 255, 0.7);
+}
+
+.reset:hover {
+    background: rgba(0, 102, 255, 1);
+    box-shadow: 0px 0px 12px rgba(0, 102, 255, 0.8);
+}

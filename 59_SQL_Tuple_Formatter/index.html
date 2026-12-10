@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SQL Data Formatter</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <h1>SQL Tuple Data Formatter</h1>
+
+    <textarea id="inputData" placeholder="Paste SQL tuples here..."></textarea>
+
+    <div class="buttons">
+        <button onclick="formatSQL()">Format Data</button>
+    </div>
+
+    <pre id="outputData" placeholder="Formatted result will appear here..."></pre>
+    <div id="copyMsg">✅ Copied to clipboard!</div>
+
+    <div class="buttons">
+        <button onclick="copyFormatted()">Copy Formatted Data</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
