@@ -1,0 +1,773 @@
+/* MiniWeb gallery: the page at the root of the repo.
+   The projects themselves live in their own folders and keep their own styles. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ________ Themes ________
+   light is the default; the theme script in index.html sets data-theme="dark"
+   from the visitor's choice or their system setting, before the page paints */
+:root {
+  --paper: #f7f5ee;
+  --card: #fffef8;
+  --thumb: #ebe9e0;
+  --ink: #253830;
+  --muted: #5d6b62;
+  --placeholder: #8a958d;
+  --line: #c7cebf;
+  /* the border a card or field takes on hover and focus */
+  --edge: #253830;
+  --accent: #2f6b4f;
+  --tag: #eef1e7;
+  --shadow: rgba(37, 56, 48, 0.09);
+  --shadow-strong: rgba(37, 56, 48, 0.14);
+  --scroll-thumb: #c3cabb;
+  --scroll-thumb-hover: #8a958d;
+
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+  --ease: 0.25s ease;
+
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --paper: #111714;
+  --card: #18201c;
+  --thumb: #1e2823;
+  --ink: #e6ebe4;
+  --muted: #9ba79f;
+  --placeholder: #6d7a72;
+  --line: #2d3a33;
+  --edge: #7f9a8a;
+  --accent: #8fc8a6;
+  --tag: #1f2b25;
+  --shadow: rgba(0, 0, 0, 0.35);
+  --shadow-strong: rgba(0, 0, 0, 0.5);
+  --scroll-thumb: #34433b;
+  --scroll-thumb-hover: #55675d;
+
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color var(--ease), color var(--ease);
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+
+/* ________ Scrollbar ________
+   a slim rounded thumb in the theme's colours. Chrome, Edge and Safari use the
+   ::-webkit-scrollbar rules; Firefox has no such selector and uses the block below */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--paper);
+}
+
+/* the border, in the track's colour, leaves a gap around the thumb */
+::-webkit-scrollbar-thumb {
+  border: 3px solid var(--paper);
+  border-radius: 999px;
+  background: var(--scroll-thumb);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scroll-thumb-hover);
+}
+
+::-webkit-scrollbar-corner {
+  background: var(--paper);
+}
+
+/* the dropdown list sits on a card, so its scrollbar is narrower and matches the card */
+.dropdown-list::-webkit-scrollbar {
+  width: 10px;
+}
+
+.dropdown-list::-webkit-scrollbar-track {
+  background: var(--card);
+}
+
+.dropdown-list::-webkit-scrollbar-thumb {
+  border-color: var(--card);
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: var(--scroll-thumb) var(--paper);
+  }
+
+  .dropdown-list {
+    scrollbar-width: thin;
+    scrollbar-color: var(--scroll-thumb) var(--card);
+  }
+}
+
+.page {
+  flex: 1;
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 24px 72px;
+}
+
+
+/* ________ Masthead ________ */
+.masthead {
+  position: relative;
+  padding: 80px 0 36px;
+  border-bottom: 2px solid var(--ink);
+}
+
+/* ________ Theme toggle ________ */
+.theme-toggle {
+  position: absolute;
+  top: 28px;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--card);
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color var(--ease), color var(--ease), background-color var(--ease);
+}
+
+.theme-toggle:hover {
+  border-color: var(--edge);
+  color: var(--accent);
+}
+
+.theme-toggle svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* the icon shows the theme a click switches to: the moon in light, the sun in dark */
+.theme-icon-sun,
+[data-theme="dark"] .theme-icon-moon {
+  display: none;
+}
+
+[data-theme="dark"] .theme-icon-sun {
+  display: block;
+}
+
+.eyebrow {
+  /* keeps the line clear of the theme toggle on narrow phones */
+  padding-right: 56px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin-top: 14px;
+  font-family: var(--serif);
+  font-size: 76px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.lead {
+  max-width: 600px;
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: 18px;
+}
+
+.range {
+  margin-top: 22px;
+  color: var(--muted);
+  font-family: var(--serif);
+  font-size: 15px;
+  font-variant-numeric: oldstyle-nums;
+}
+
+
+/* ________ Search and category ________ */
+.finder {
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field label,
+.field-label {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.field input,
+.dropdown-button {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-size: 16px;
+  transition: border-color var(--ease);
+}
+
+.field input::placeholder {
+  color: var(--placeholder);
+}
+
+.field input:hover,
+.dropdown-button:hover {
+  border-color: var(--muted);
+}
+
+.field input:focus,
+.dropdown.is-open .dropdown-button {
+  border-color: var(--edge);
+}
+
+
+/* ________ Category dropdown ________ */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.dropdown-value {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dropdown-chevron {
+  flex-shrink: 0;
+  width: 12px;
+  height: 8px;
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform var(--ease);
+}
+
+.dropdown.is-open .dropdown-chevron {
+  transform: rotate(180deg);
+}
+
+.dropdown-list {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 20;
+  max-height: 340px;
+  overflow-y: auto;
+  padding: 6px;
+  border: 1px solid var(--edge);
+  border-radius: 4px;
+  background: var(--card);
+  box-shadow: 0 14px 32px var(--shadow-strong);
+  list-style: none;
+  animation: dropdown-in 0.16s ease-out;
+}
+
+.dropdown-list:focus {
+  outline: none;
+}
+
+@keyframes dropdown-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+.dropdown-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  border-radius: 3px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* the option under the mouse or the arrow keys */
+.dropdown-option.is-active {
+  background: var(--tag);
+}
+
+/* a tick marks the chosen category, and keeps every label lined up */
+.dropdown-option::before {
+  content: "";
+  flex-shrink: 0;
+  width: 10px;
+  height: 6px;
+  margin: -3px 2px 0;
+  border-left: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent);
+  transform: rotate(-45deg);
+  opacity: 0;
+}
+
+.dropdown-option[aria-selected="true"] {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.dropdown-option[aria-selected="true"]::before {
+  opacity: 1;
+}
+
+.dropdown-count {
+  margin-left: auto;
+  color: var(--muted);
+  font-family: var(--serif);
+  font-size: 14px;
+  font-weight: 400;
+  font-variant-numeric: oldstyle-nums;
+}
+
+.status {
+  margin: 22px 0 16px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+
+/* ________ Project cards ________ */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr));
+  gap: 22px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--card);
+  text-decoration: none;
+  transition: border-color var(--ease), transform var(--ease), box-shadow var(--ease);
+}
+
+.card:hover {
+  border-color: var(--edge);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px var(--shadow);
+}
+
+.card-thumb {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  background: var(--thumb);
+}
+
+/* the thumbnails are full-page screenshots, so the top of the page is kept in view */
+.card-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.5s ease;
+}
+
+.card:hover .card-thumb img {
+  transform: scale(1.04);
+}
+
+.card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px 20px 20px;
+}
+
+.card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.card-number {
+  color: var(--muted);
+  font-family: var(--serif);
+  font-size: 22px;
+  font-variant-numeric: oldstyle-nums;
+  line-height: 1;
+}
+
+.card-tag {
+  padding: 2px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--tag);
+  color: var(--muted);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.card-title {
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.card-desc {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 8px;
+  font-size: 13px;
+}
+
+.card-tech {
+  color: var(--muted);
+  letter-spacing: 0.04em;
+}
+
+.card-open {
+  color: var(--accent);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.card-open span {
+  display: inline-block;
+  transition: transform var(--ease);
+}
+
+.card:hover .card-open span {
+  transform: translate(2px, -2px);
+}
+
+
+/* ________ Empty, error and loading states ________ */
+.notice {
+  grid-column: 1 / -1;
+  padding: 40px 24px;
+  border: 1px dashed var(--line);
+  border-radius: 6px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.notice code {
+  padding: 1px 6px;
+  border-radius: 3px;
+  background: var(--tag);
+  color: var(--ink);
+  font-size: 0.92em;
+}
+
+.notice button {
+  margin-top: 14px;
+  padding: 9px 18px;
+  border: 1px solid var(--ink);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background var(--ease), color var(--ease);
+}
+
+.notice button:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+
+/* ________ Footer ________ */
+.footer {
+  border-top: 1px solid var(--line);
+  background: var(--card);
+  color: var(--muted);
+  font-size: 14px;
+  transition: background-color var(--ease);
+}
+
+/* both rows line up with the page content above */
+.footer-inner,
+.footer-bottom {
+  width: min(100% - 48px, 1132px);
+  margin: 0 auto;
+}
+
+.footer-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 48px;
+  padding: 56px 0 44px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 26px;
+  line-height: 1;
+}
+
+.footer-logo img {
+  width: 36px;
+  height: 36px;
+}
+
+.footer-about {
+  max-width: 380px;
+  margin-top: 16px;
+  line-height: 1.65;
+}
+
+.footer-social {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+  list-style: none;
+}
+
+.footer-social a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--ink);
+  transition: border-color var(--ease), color var(--ease), transform var(--ease);
+}
+
+.footer-social a:hover {
+  border-color: var(--edge);
+  color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.footer-social svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.footer-heading {
+  margin-bottom: 16px;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.footer-links ul {
+  display: grid;
+  gap: 11px;
+  list-style: none;
+}
+
+.footer-links a,
+.footer-top {
+  color: var(--muted);
+  text-decoration: none;
+  transition: color var(--ease);
+}
+
+.footer-links a:hover,
+.footer-top:hover {
+  color: var(--accent);
+}
+
+/* a small arrow marks the links that open in a new tab; screen readers skip it */
+.footer-links a[target="_blank"]::after {
+  content: " \2197";
+  content: " \2197" / "";
+  font-size: 12px;
+  opacity: 0.55;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding: 20px 0 28px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+}
+
+/* the author's name links to the main portfolio */
+.footer-credit a {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 4px;
+  transition: color var(--ease), text-decoration-color var(--ease);
+}
+
+.footer-credit a:hover {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+
+.footer-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-top svg {
+  width: 12px;
+  height: 12px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform var(--ease);
+}
+
+.footer-top:hover svg {
+  transform: translateY(-2px);
+}
+
+
+/* ________ Smaller screens ________ */
+@media (max-width: 720px) {
+  .page {
+    padding: 0 18px 56px;
+  }
+
+  .masthead {
+    padding: 52px 0 28px;
+  }
+
+  .title {
+    font-size: 56px;
+  }
+
+  .lead {
+    font-size: 16px;
+  }
+
+  .finder {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-top: 26px;
+  }
+
+  .grid {
+    gap: 18px;
+  }
+
+  .footer-inner,
+  .footer-bottom {
+    width: calc(100% - 36px);
+  }
+
+  .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding: 44px 0 36px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

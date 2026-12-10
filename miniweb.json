@@ -5,6 +5,7 @@
       "id": 1,
       "folder": "01_Code_Joke",
       "title": "Code Joke",
+      "category": "Games & Fun",
       "description": "A playful joke card built for developers that reveals a fresh programming punchline on demand, wrapped in a clean centered layout with smooth reveal interaction.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -12,6 +13,7 @@
       "id": 2,
       "folder": "02_Digital_Clock",
       "title": "Digital Clock",
+      "category": "Time",
       "description": "A live digital clock that updates every second, displaying hours, minutes and seconds over a styled background for a simple real-time time-keeping widget.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -19,6 +21,7 @@
       "id": 3,
       "folder": "03_Content_Card",
       "title": "Content Card",
+      "category": "Cards",
       "description": "A neatly styled content card presenting a heading, body text and call-to-action, showing how spacing, shadows and typography combine into a polished UI component.",
       "tech": ["html5", "css3"]
     },
@@ -26,6 +29,7 @@
       "id": 4,
       "folder": "04_3D_Rotation",
       "title": "3D Rotation",
+      "category": "Animations",
       "description": "A pure CSS 3D rotation effect where an image spins in perspective space, demonstrating transform, perspective and keyframe animation without a single line of JavaScript.",
       "tech": ["html5", "css3"]
     },
@@ -33,6 +37,7 @@
       "id": 5,
       "folder": "05_Navigation_hover",
       "title": "Navigation Hover",
+      "category": "Navigation",
       "description": "A navigation bar with animated hover states where links glide, underline and change colour on pointer entry, showing clean CSS transition-driven menu interaction.",
       "tech": ["html5", "css3"]
     },
@@ -40,6 +45,7 @@
       "id": 6,
       "folder": "06_Transparent_Login_Form",
       "title": "Transparent Login Form",
+      "category": "Components",
       "description": "A glassmorphism login form floating over a background image, with frosted blur, translucent inputs and a modern sign-in layout built entirely in CSS.",
       "tech": ["html5", "css3"]
     },
@@ -47,6 +53,7 @@
       "id": 7,
       "folder": "07_Links_Navigation",
       "title": "Links Navigation",
+      "category": "Navigation",
       "description": "A styled navigation link set exploring underline, glow and slide effects on hover, useful as a reusable header menu for any small website layout.",
       "tech": ["html5", "css3"]
     },
@@ -54,6 +61,7 @@
       "id": 8,
       "folder": "08_Menu_Cards",
       "title": "Menu Cards",
+      "category": "Cards",
       "description": "A food-style menu built from image cards, each with a title, description and price, arranged in a responsive grid with hover elevation effects.",
       "tech": ["html5", "css3"]
     },
@@ -61,6 +69,7 @@
       "id": 9,
       "folder": "09_Rating_Component",
       "title": "Rating Component",
+      "category": "Components",
       "description": "An interactive star rating widget where users pick a score and receive instant feedback, with SVG icons and a thank-you state after submission.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -68,6 +77,7 @@
       "id": 10,
       "folder": "10_Image_Uploader",
       "title": "Image Uploader",
+      "category": "Components",
       "description": "An image upload interface that lets users choose a file and instantly preview it in the browser, handling file input and object URL rendering.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -75,6 +85,7 @@
       "id": 11,
       "folder": "11_Text_Image",
       "title": "Text Image",
+      "category": "Animations",
       "description": "A typographic effect that clips a background image inside large display text, creating a striking image-filled headline using CSS background-clip techniques.",
       "tech": ["html5", "css3"]
     },
@@ -82,6 +93,7 @@
       "id": 12,
       "folder": "12_Hamburger_Menu",
       "title": "Hamburger Menu",
+      "category": "Navigation",
       "description": "A responsive hamburger menu that toggles a slide-in navigation panel, animating the icon bars into a close button for a mobile-friendly navigation pattern.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -89,6 +101,7 @@
       "id": 13,
       "folder": "13_Article_Preview_Card",
       "title": "Article Preview Card",
+      "category": "Cards",
       "description": "An article preview card with thumbnail, author details and a share button that reveals social icons, recreating a common blog listing component.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -96,6 +109,7 @@
       "id": 14,
       "folder": "14_Menu_Button_Extended",
       "title": "Menu Button Extended",
+      "category": "Navigation",
       "description": "A floating action button that fans out into multiple option icons when clicked, using rotation and staggered transitions for a smooth radial menu.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -103,6 +117,7 @@
       "id": 15,
       "folder": "15_Profile",
       "title": "Profile Card",
+      "category": "Cards",
       "description": "A profile card showing an avatar, name, bio and social links, with hover interactions that bring the user details forward in a compact layout.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -110,6 +125,7 @@
       "id": 16,
       "folder": "16_Button",
       "title": "Toggle Button",
+      "category": "Components",
       "description": "An animated ON and OFF toggle button styled with glow and sliding indicator, demonstrating how pure CSS can express switch state visually.",
       "tech": ["html5", "css3"]
     },
@@ -117,6 +133,7 @@
       "id": 17,
       "folder": "17_Teacher_Card",
       "title": "Teacher Card",
+      "category": "Cards",
       "description": "A teacher profile card featuring a photo, subject and short introduction, designed as a reusable staff or team member display component.",
       "tech": ["html5", "css3"]
     },
@@ -124,6 +141,7 @@
       "id": 18,
       "folder": "18_Cursor",
       "title": "Custom Cursor",
+      "category": "Animations",
       "description": "A custom cursor that replaces the default pointer with a trailing animated shape following mouse movement across the page for a playful browsing feel.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -131,6 +149,7 @@
       "id": 19,
       "folder": "19_Product_Card",
       "title": "Product Card",
+      "category": "Cards",
       "description": "An e-commerce product card with image, name, price and buy action, using hover effects to highlight the item in a shop-style grid.",
       "tech": ["html5", "css3"]
     },
@@ -138,6 +157,7 @@
       "id": 20,
       "folder": "20_NFT_Card",
       "title": "NFT Card",
+      "category": "Cards",
       "description": "An NFT preview card showing artwork, price in ETH, remaining time and creator, with an overlay effect revealed when hovering the image.",
       "tech": ["html5", "css3"]
     },
@@ -145,6 +165,7 @@
       "id": 21,
       "folder": "21_Color_Changer",
       "title": "Random Color Changer",
+      "category": "Games & Fun",
       "description": "A background colour randomiser that generates a new hex value on every click, updating the page background and displaying the current colour code.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -152,6 +173,7 @@
       "id": 22,
       "folder": "22_Lines",
       "title": "Animated Rings",
+      "category": "Animations",
       "description": "A looping animation of concentric neon circles tilted in 3D space, pulsing in sequence to create a hypnotic tunnel effect from pure CSS.",
       "tech": ["html5", "css3"]
     },
@@ -159,6 +181,7 @@
       "id": 23,
       "folder": "23_Copy_Paste",
       "title": "Copy Paste Prank",
+      "category": "Games & Fun",
       "description": "A lighthearted prank page that intercepts copy actions and swaps the clipboard content with a funny message, playing with the clipboard API.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -166,6 +189,7 @@
       "id": 24,
       "folder": "24_ToDo_List",
       "title": "To-Do List",
+      "category": "Tools",
       "description": "A task manager where users add, complete and delete items from a running list, keeping day-to-day work organised in a simple checklist interface.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -173,6 +197,7 @@
       "id": 25,
       "folder": "25_Calculator",
       "title": "Calculator",
+      "category": "Tools",
       "description": "A working calculator handling addition, subtraction, multiplication and division through a keypad grid, with a display that tracks the current expression.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -180,6 +205,7 @@
       "id": 26,
       "folder": "26_Date",
       "title": "Calendar Date",
+      "category": "Time",
       "description": "A calendar tile that reads the system date and displays the day number, weekday, month and year in a clean card-style presentation.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -187,6 +213,7 @@
       "id": 27,
       "folder": "27_AI_Assistant",
       "title": "AI Assistant",
+      "category": "Tools",
       "description": "A voice-driven virtual assistant named Vision that listens to spoken commands and responds aloud using the browser speech recognition and synthesis APIs.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -194,6 +221,7 @@
       "id": 28,
       "folder": "28_Password_Generator",
       "title": "Password Generator",
+      "category": "Tools",
       "description": "A password generator that builds strong random strings from selected character sets and length, with a one-click copy button for quick reuse.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -201,6 +229,7 @@
       "id": 29,
       "folder": "29_Stopwatch",
       "title": "Stopwatch",
+      "category": "Time",
       "description": "A stopwatch with start, stop and reset controls that counts minutes, seconds and milliseconds, useful for timing short activities in the browser.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -208,6 +237,7 @@
       "id": 30,
       "folder": "30_Accordion",
       "title": "Accordion",
+      "category": "Components",
       "description": "A collapsible FAQ accordion where clicking a question expands its answer and closes the others, built without JavaScript using CSS checkbox toggles.",
       "tech": ["html5", "css3"]
     },
@@ -215,6 +245,7 @@
       "id": 31,
       "folder": "31_Menu_Button",
       "title": "Menu Button",
+      "category": "Navigation",
       "description": "An animated menu button that morphs its bars into a cross and reveals navigation options, demonstrating state-driven icon animation on click.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -222,6 +253,7 @@
       "id": 32,
       "folder": "32_Password_Indicator",
       "title": "Password Indicator",
+      "category": "Components",
       "description": "A password field with a live strength meter and visibility toggle, colouring the indicator as the typed password grows weaker or stronger.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -229,6 +261,7 @@
       "id": 33,
       "folder": "33_Quiz_App",
       "title": "Quiz App",
+      "category": "Games & Fun",
       "description": "A multiple-choice quiz that walks through questions, marks answers right or wrong instantly and shows a final score summary at the end.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -236,6 +269,7 @@
       "id": 34,
       "folder": "34_Tic_Tac_Toe",
       "title": "Tic Tac Toe",
+      "category": "Games & Fun",
       "description": "A two-player tic tac toe game on a three by three board, detecting wins and draws and offering a reset for a fresh round.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -243,6 +277,7 @@
       "id": 35,
       "folder": "35_Decimal_To_Binary",
       "title": "Decimal To Binary",
+      "category": "Tools",
       "description": "A number converter that turns any decimal input into its binary equivalent instantly, making base conversion easy to understand and verify.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -250,6 +285,7 @@
       "id": 36,
       "folder": "36_Weather_App",
       "title": "Weather App",
+      "category": "Tools",
       "description": "A weather dashboard layout presenting temperature, conditions and location with supporting icons, focused on the visual design of a forecast interface.",
       "tech": ["html5", "css3"]
     },
@@ -257,6 +293,7 @@
       "id": 37,
       "folder": "37_Emoji",
       "title": "Random Emoji",
+      "category": "Games & Fun",
       "description": "An emoji randomiser that swaps in a different face on every click, giving a quick and cheerful demonstration of random selection from an array.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -264,6 +301,7 @@
       "id": 38,
       "folder": "38_Pikachu",
       "title": "Pikachu Animation",
+      "category": "Animations",
       "description": "An animated Pikachu drawn entirely with shapes and styling, blinking and moving through keyframes to bring the character to life in the browser.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -271,6 +309,7 @@
       "id": 39,
       "folder": "39_Solar_System",
       "title": "Solar System",
+      "category": "Animations",
       "description": "A miniature solar system where the earth orbits a glowing sun while the moon circles the earth, animated continuously with CSS keyframes.",
       "tech": ["html5", "css3"]
     },
@@ -278,6 +317,7 @@
       "id": 40,
       "folder": "40_Age_Calculator",
       "title": "Age Calculator",
+      "category": "Tools",
       "description": "An age calculator that takes a birth date and returns the exact years, months and days elapsed, handling date arithmetic in the browser.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -285,6 +325,7 @@
       "id": 41,
       "folder": "41_Random_Password_Generator",
       "title": "Random Password Generator",
+      "category": "Tools",
       "description": "A password tool that mixes letters, numbers and symbols into a random secure string, with adjustable length and instant regeneration on demand.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -292,6 +333,7 @@
       "id": 42,
       "folder": "42_Note_App",
       "title": "Note App",
+      "category": "Tools",
       "description": "A note-taking app for creating, editing and deleting notes, storing them in the browser so written thoughts survive a page refresh.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -299,6 +341,7 @@
       "id": 43,
       "folder": "43_Squares",
       "title": "Squares Loader",
+      "category": "Animations",
       "description": "A loading animation of nested rotating squares blended together, spinning in opposite directions to create a colourful and endlessly looping preloader.",
       "tech": ["html5", "css3"]
     },
@@ -306,6 +349,7 @@
       "id": 44,
       "folder": "44_Clock",
       "title": "Analog Clock",
+      "category": "Time",
       "description": "An analog clock with hour, minute and second hands rotating in real time around a styled dial, reflecting the current system time.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -313,6 +357,7 @@
       "id": 45,
       "folder": "45_Text_To_Speech",
       "title": "Text To Speech",
+      "category": "Tools",
       "description": "A text to speech converter that reads typed input aloud through the browser speech synthesis API, with voice selection and playback controls.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -320,6 +365,7 @@
       "id": 46,
       "folder": "46_Calculator",
       "title": "Calculator UI",
+      "category": "Tools",
       "description": "A calculator interface focused on layout and styling, arranging the display and keypad into a clean grid with pressed and hover states.",
       "tech": ["html5", "css3"]
     },
@@ -327,6 +373,7 @@
       "id": 47,
       "folder": "47_Stopwatch",
       "title": "Stopwatch Timer",
+      "category": "Time",
       "description": "A minimal stopwatch tracking elapsed time with start, pause and reset actions, updating the display continuously through timer intervals.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -334,6 +381,7 @@
       "id": 48,
       "folder": "48_Popup",
       "title": "Popup Modal",
+      "category": "Components",
       "description": "A confirmation popup that appears after submitting a form, thanking the user and dismissing on acknowledgement with a smooth scale-in animation.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -341,6 +389,7 @@
       "id": 49,
       "folder": "49_Image_gallery",
       "title": "Image Gallery",
+      "category": "Components",
       "description": "An image gallery arranging photos in a responsive grid and opening the selected one in a larger lightbox view for closer inspection.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -348,6 +397,7 @@
       "id": 50,
       "folder": "50_Money_Exchange",
       "title": "Currency Converter",
+      "category": "Tools",
       "description": "An exchange rate calculator that converts an amount between two selected currencies, with a swap control to flip the conversion direction quickly.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -355,6 +405,7 @@
       "id": 51,
       "folder": "51_Nav_Links",
       "title": "Nav Links",
+      "category": "Navigation",
       "description": "A navigation link bar with animated indicators that follow the active item, showing how motion can communicate the current page to visitors.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -362,6 +413,7 @@
       "id": 52,
       "folder": "52_Button_Hover",
       "title": "Button Hover",
+      "category": "Components",
       "description": "A collection of buttons with creative hover effects including fills, glows and sliding backgrounds, built purely with CSS transitions and pseudo elements.",
       "tech": ["html5", "css3"]
     },
@@ -369,6 +421,7 @@
       "id": 53,
       "folder": "53_Rotating_Images",
       "title": "Rotating Images",
+      "category": "Animations",
       "description": "A rotating image carousel that cycles through photos in a circular arrangement, blending transform animation with scripted timing for continuous motion.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -376,6 +429,7 @@
       "id": 54,
       "folder": "54_Bulb",
       "title": "Light Bulb",
+      "category": "Games & Fun",
       "description": "A light bulb switch that turns the room bright or dark on click, changing the bulb glow and page background to match the state.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -383,6 +437,7 @@
       "id": 55,
       "folder": "55_Jokes",
       "title": "Jokes Generator",
+      "category": "Games & Fun",
       "description": "A joke generator that pulls a new one-liner each time the button is pressed, presenting it on a simple and readable card.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -390,6 +445,7 @@
       "id": 56,
       "folder": "56_Shape_Clicker",
       "title": "Shape Clicker Game",
+      "category": "Games & Fun",
       "description": "A reflex game where shapes appear at random positions and players click them quickly to score points before the round timer runs out.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -397,6 +453,7 @@
       "id": 57,
       "folder": "57_Word_Counter",
       "title": "Word Counter",
+      "category": "Tools",
       "description": "A live word and character counter that analyses typed text as it is entered, helping writers stay within a target length.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -404,6 +461,7 @@
       "id": 58,
       "folder": "58_Card",
       "title": "Hanging Icon Cards",
+      "category": "Cards",
       "description": "Vertical cards with icons hanging above them, arranged side by side to present short blocks of content in a distinctive layout.",
       "tech": ["html5", "css3"]
     },
@@ -411,6 +469,7 @@
       "id": 59,
       "folder": "59_SQL_Tuple_Formatter",
       "title": "SQL Tuple Formatter",
+      "category": "Tools",
       "description": "A developer utility that reshapes pasted values into properly formatted SQL tuples, with one-click copying of the result to the clipboard.",
       "tech": ["html5", "css3", "javascript"]
     },
@@ -418,6 +477,7 @@
       "id": 60,
       "folder": "60_Battles",
       "title": "CSS Battles",
+      "category": "Animations",
       "description": "A grid showcase of CSS battle recreations, rebuilding letters, shapes and Pacman-style scenes from minimal markup and creative styling alone.",
       "tech": ["html5", "css3"]
     }
